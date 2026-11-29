@@ -5,13 +5,38 @@
 #include <float.h>
 #include <stdbool.h>
 
-
+/**
+ * @brief Считывает с клавиатуры занчение с плавающей точкой
+ * @return Считанное значение
+ */
 double getValue(const char* message);
+
+/**
+ * @brief Проверка, что шаг (значение переменной) не равно и больше 0. Иначе возвращает сообщение и ошибку
+ */
 void checkStep(const double step);
+
+/**
+ * @brief Проверка, что  начальное значение области не больше конечного. Иначе возвращает сообщение и ошибку
+ */
 void checkSegment(const double x_begin,const double x_end);
+
+/**
+ * @brief Проверка сможет ли при данном значении переменной выполнится условие ОДЗ (Области допустимых значений)
+ * @return True при выполнении всех условий. Иначе False
+ */
 bool isOOF(const double x);
+
+/**
+ * @brief Считает значение функции по значению переменной
+ * @return Считанное значение
+ */
 double getY(const double x);
 
+/**
+ * @brief Точка входа в программу
+ * @return 0, если программа выполнена корректно, иначе не 0
+ */
 int main()
 {
     double x_begin = getValue("Enter segment start: ");
