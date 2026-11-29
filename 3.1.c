@@ -6,7 +6,7 @@
 #include <stdbool.h>
 
 /**
- * @brief Считывает с клавиатуры занчение с плавающей точкой
+ * @brief Считывает с клавиатуры значение с плавающей точкой
  * @return Считанное значение
  */
 double getValue(const char* message);
