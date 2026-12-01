@@ -144,5 +144,5 @@ double sumE(const double e)
 
 double getCoef(const int i)
 {
-    return -(i+2)/(i+1);
+    return -(i+2.0)/(i+1);
 }
