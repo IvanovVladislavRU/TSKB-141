@@ -28,7 +28,7 @@ void checkPositive(const int n);
 
 /**
  * @brief Проверяет значение e на положительность. Иначе выводит сообщение и ошибку
- * @bried e - значение e
+ * @param e - значение e
  */
 void checkEpsilon(const double e);
 
@@ -144,5 +144,5 @@ double sumE(const double e)
 
 double getCoef(const int i)
 {
-    return -(i+2.0)/(i+1);
+    return -(i+2.0)/((i+1.0)*(i+1.0));
 }
